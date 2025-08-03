@@ -1,4 +1,4 @@
-# 🔁 GitLab to GitHub Repo Mirroring
+# GitLab-to-GitHub-Repo-Mirroring
 
 ## Introduction
 In the development world, repositories are treasures that we have because we keep all of our works in there. However, sometimes we need to use more than one repository and there might be a requirement that synchronizing two repositories.
